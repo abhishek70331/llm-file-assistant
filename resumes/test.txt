@@ -1,0 +1,4 @@
+John Doe
+Backend Developer
+Skills: Python, Node.js, MongoDB
+Built REST APIs and scalable systems.
